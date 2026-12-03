@@ -1,0 +1,40 @@
+{
+  "marketId": "test-sol-1",
+  "question": "Will SOL close above $60 by Dec 5?",
+  "type": "price-threshold",
+  "asset": "SOL",
+  "strike": 60,
+  "direction": "above",
+  "priceAtExpiry": 64.31,
+  "feedId": null,
+  "sources": [
+    {
+      "name": "coinbase",
+      "price": 64.23,
+      "publishTime": 1796296924,
+      "feedId": null
+    },
+    {
+      "name": "kraken",
+      "price": 64.31,
+      "publishTime": 1796296925,
+      "feedId": null
+    },
+    {
+      "name": "coingecko",
+      "price": 64.56,
+      "publishTime": 1796296928,
+      "feedId": null
+    }
+  ],
+  "spotAgreementSpread": 0.005131394806406442,
+  "outcome": "yes",
+  "outcomeReason": "SOL $64.31 is above $60 => YES",
+  "timestamp": 1796296928,
+  "evaluatedAt": "2026-12-03T11:22:08.731Z",
+  "disputeUntil": 1796300528,
+  "flagged": false,
+  "needsReview": false,
+  "resolved": false,
+  "resolveTx": null
+}

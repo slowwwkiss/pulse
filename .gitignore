@@ -1,0 +1,12 @@
+# Pulse repo — never commit secrets or build output
+keys/
+.env*
+app/.env.local
+node_modules/
+app/node_modules/
+.next/
+app/.next/
+out/
+*.pem
+*.tsbuildinfo
+.DS_Store

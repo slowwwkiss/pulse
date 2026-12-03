@@ -1,0 +1,1 @@
+{"entries":[],"note":"Resolver evidence log. The Pulse agent (resolver loop) appends one entry per market it resolves. Until then this file is empty and the market detail page shows 'Belum ada evidence'. Entry schema: {marketId, marketPda, outcome ('yes'|'no'), source, price, feed, timestamp (unix sec), tx, note}.","version":1}
